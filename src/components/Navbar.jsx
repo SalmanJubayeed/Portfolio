@@ -45,7 +45,7 @@ export default function Navbar() {
         >
           {/* Brand Name */}
           <a
-            href="#"
+            href=""
             className="font-bold text-lg tracking-wide text-white hover:text-sky-400 transition shrink-0"
           >
             {profile.name}
