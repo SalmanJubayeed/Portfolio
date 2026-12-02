@@ -28,58 +28,59 @@ export default function Navbar() {
 
   return (
     <header className="fixed top-4 left-0 right-0 z-50 flex justify-center px-4">
-      <nav
-        className="
-        relative
-        w-full max-w-5xl
-        px-6 py-3.5
-        rounded-2xl
-        bg-white/5
-        backdrop-blur-xl
-        border border-white/10
-        flex justify-between items-center
-        shadow-lg
-        hover:border-sky-400/30
-        transition-all duration-300
-        "
-      >
-        {/* Brand Name */}
-        <a
-          href="#"
-          className="font-bold text-lg tracking-wide text-white hover:text-sky-400 transition shrink-0"
+      <div className="relative w-full max-w-5xl">
+        <nav
+          className="
+          w-full
+          px-6 py-3.5
+          rounded-2xl
+          bg-white/5
+          backdrop-blur-xl
+          border border-white/10
+          flex justify-between items-center
+          shadow-lg
+          hover:border-sky-400/30
+          transition-all duration-300
+          "
         >
-          {profile.name}
-        </a>
-
-        {/* Desktop Navigation (visible on lg screens 1024px+) */}
-        <div className="hidden lg:flex items-center space-x-7 text-sm">
-          {navLinks.map((link) => (
-            <a
-              key={link.name}
-              href={link.href}
-              className="text-slate-300 hover:text-sky-400 font-medium transition"
-            >
-              {link.name}
-            </a>
-          ))}
-        </div>
-
-        {/* Mobile & Tablet Toggle Button (visible on screens < 1024px) */}
-        <div className="flex lg:hidden items-center">
-          <button
-            onClick={() => setIsOpen(!isOpen)}
-            aria-label="Toggle Navigation Menu"
-            className="
-              w-10 h-10 rounded-xl
-              flex items-center justify-center
-              bg-white/5 border border-white/10
-              text-slate-200 hover:text-sky-400 hover:border-sky-400/40
-              transition-all duration-200
-            "
+          {/* Brand Name */}
+          <a
+            href="#"
+            className="font-bold text-lg tracking-wide text-white hover:text-sky-400 transition shrink-0"
           >
-            {isOpen ? <FaTimes size={16} /> : <FaBars size={16} />}
-          </button>
-        </div>
+            {profile.name}
+          </a>
+
+          {/* Desktop Navigation (visible on lg screens 1024px+) */}
+          <div className="hidden lg:flex items-center space-x-7 text-sm">
+            {navLinks.map((link) => (
+              <a
+                key={link.name}
+                href={link.href}
+                className="text-slate-300 hover:text-sky-400 font-medium transition"
+              >
+                {link.name}
+              </a>
+            ))}
+          </div>
+
+          {/* Mobile & Tablet Toggle Button (visible on screens < 1024px) */}
+          <div className="flex lg:hidden items-center">
+            <button
+              onClick={() => setIsOpen(!isOpen)}
+              aria-label="Toggle Navigation Menu"
+              className="
+                w-10 h-10 rounded-xl
+                flex items-center justify-center
+                bg-white/5 backdrop-blur-xl border border-white/10
+                text-slate-200 hover:text-sky-400 hover:border-sky-400/40
+                transition-all duration-200
+              "
+            >
+              {isOpen ? <FaTimes size={16} /> : <FaBars size={16} />}
+            </button>
+          </div>
+        </nav>
 
         {/* Mobile & Tablet Dropdown Menu matching card transparent look */}
         <AnimatePresence>
@@ -92,8 +93,8 @@ export default function Navbar() {
               className="
                 absolute top-full left-0 right-0 mt-3
                 p-4 rounded-2xl
-                bg-white/10 backdrop-blur-2xl
-                border border-white/15
+                bg-white/5 backdrop-blur-xl
+                border border-white/10
                 shadow-2xl shadow-black/50
                 flex flex-col space-y-1.5
                 lg:hidden
@@ -117,7 +118,7 @@ export default function Navbar() {
             </motion.div>
           )}
         </AnimatePresence>
-      </nav>
+      </div>
     </header>
   );
 }

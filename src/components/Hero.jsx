@@ -44,9 +44,9 @@ export default function Hero() {
             "
           />
 
-          {/* White name text */}
+          {/* Name */}
           <motion.h1
-            className="relative text-5xl md:text-6xl font-bold text-white"
+            className="relative text-5xl md:text-6xl font-bold text-sky-400"
             initial={{ opacity: 0, y: -40 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.9 }}
@@ -57,7 +57,7 @@ export default function Hero() {
       </div>
 
       <motion.p
-        className="mt-4 text-xl md:text-2xl font-medium text-sky-400"
+        className="mt-4 text-xl md:text-2xl font-medium text-white"
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.9, delay: 0.2 }}
