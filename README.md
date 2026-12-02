@@ -8,7 +8,7 @@ Modern developer portfolio built with:
 - Framer Motion
 
 ## Live Site
-https://your-vercel-link.vercel.app
+https://salmanjubayeed.vercel.app
 
 ## Features
 - Animated gradient background
